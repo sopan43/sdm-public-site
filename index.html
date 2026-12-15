@@ -9,7 +9,9 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#13306a">
 <link rel="canonical" href="https://sdmschoolmorena.onrender.com/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="S.D.M. Public High School, Morena">
@@ -32,6 +34,7 @@
   "alternateName": ["SDM Public High School", "एस.डी.एम. पब्लिक उच्च विद्यालय"],
   "url": "https://sdmschoolmorena.onrender.com/",
   "image": "https://sdmschoolmorena.onrender.com/og-image.jpg",
+  "logo": "https://sdmschoolmorena.onrender.com/logo.png",
   "description": "English medium school in Morena, Madhya Pradesh, teaching Nursery to Class 10 under the MP State Board, since 2000.",
   "foundingDate": "2000",
   "telephone": "+91 70009 00105",
@@ -71,7 +74,8 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
 header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Baloo 2";font-weight:800;font-size:20px}
-.mark b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--deep);font-size:15px}
+.mark img{display:block;height:44px;width:auto;border-radius:6px}
+footer .flogo{height:36px;width:auto;border-radius:4px;vertical-align:middle;margin-right:10px}
 nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
 nav a{text-decoration:none;opacity:.9;font-weight:600;padding:10px 0}
 nav a:hover{color:var(--sun)}
@@ -130,7 +134,7 @@ footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 <body>
 <header>
   <div class="wrap">
-    <a class="mark" href="#top"><b>SDM</b>S.D.M. Public High School</a>
+    <a class="mark" href="#top"><img src="/logo.png" alt="S.D.M. Public School logo" width="66" height="44">S.D.M. Public High School</a>
     <nav aria-label="Sections">
       <a href="#about">About</a><a href="#classes">Classes</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a>
     </nav>
@@ -237,7 +241,7 @@ footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <span>© S.D.M. Public High School, Morena</span>
+    <span><img class="flogo" src="/logo.png" alt="" width="54" height="36">© S.D.M. Public High School, Morena</span>
     <span>M.S. Road, Morena, Madhya Pradesh 476001</span>
   </div>
 </footer>
